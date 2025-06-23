@@ -1,40 +1,40 @@
 {
   "basics": {
-    "name": "Your Sidebar Name",
-    "email": "none@example.org",
+    "name": "Isaac S. Wheeler",
+    "email": "ickaser@gmail.com",
     "phone": "",
-    "website": "https://academicpages.github.io",
-    "summary": "Currently employed at Red Brick University. Short biography for the left-hand sidebar",
+    "website": "https://ickaser.github.io",
+    "summary": "PhD Candidate at Purdue University. Chemical engineer, Julia enthusiast, open source contributor",
     "location": {
       "address": "",
       "postalCode": "",
-      "city": "Earth",
+      "city": "Lafayette",
       "countryCode": "US",
-      "region": ""
+      "region": "Indiana"
     },
     "profiles": [
       {
         "network": "Google Scholar",
         "username": "",
-        "url": "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+        "url": "https://scholar.google.com/citations?user=OgJpqXEAAAAJ"
       },
       {
         "network": "ORCID",
         "username": "",
-        "url": "http://orcid.org/yourorcidurl"
+        "url": "https://orcid.org/0000-0002-9717-073X"
       },
       {
         "network": "GitHub",
         "username": "academicpages",
-        "url": "https://github.com/academicpages"
+        "url": "https://github.com/ickaser"
       }
     ]
   },
   "work": [],
   "education": [
     {
-      "institution": "GitHub University",
-      "area": "Ph.D in Version Control Theory",
+      "institution": "Purdue University",
+      "area": "Ph.D in Chemical Engineering",
       "studyType": "",
       "startDate": "",
       "endDate": "2018",
@@ -42,26 +42,17 @@
       "courses": []
     },
     {
-      "institution": "GitHub University",
+      "institution": "Brigham Young University",
       "area": "M.S. in Jekyll",
       "studyType": "",
       "startDate": "",
       "endDate": "2014",
       "gpa": null,
       "courses": []
-    },
-    {
-      "institution": "GitHub University",
-      "area": "B.S. in GitHub",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2012",
-      "gpa": null,
-      "courses": []
     }
   ],
   "skills": [],
-  "languages": [],
+  "languages": ["English", "Italian"],
   "interests": [],
   "references": [],
   "publications": [
