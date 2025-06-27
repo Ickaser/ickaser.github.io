@@ -131,13 +131,13 @@
       "description": ""
     }
   ],
-  "portfolio": [
+  "opensource": [
     {
-      "name": "Portfolio item number 1",
-      "category": "portfolio",
+      "name": "Open source contribution 1",
+      "category": "opensource",
       "date": "",
       "url": "",
-      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+      "description": "Short description of open source contribution 1<br/><img src='/images/500x300.png'>"
     }
   ]
 }

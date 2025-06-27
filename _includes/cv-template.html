@@ -210,12 +210,12 @@
   </div>
   {% endif %}
   
-  {% if cv.portfolio.size > 0 %}
-  <!-- Portfolio -->
+  {% if cv.opensource.size > 0 %}
+  <!-- Open source -->
   <div class="cv-section">
-    <h2>Portfolio</h2>
+    <h2>Open source</h2>
     <ul class="cv-list">
-      {% for item in cv.portfolio %}
+      {% for item in cv.opensource %}
       <li class="cv-item">
         <div class="cv-item-header">
           <div class="cv-item-title">{{ item.name }}</div>

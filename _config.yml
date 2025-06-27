@@ -221,7 +221,7 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
-  portfolio:
+  opensource:
     output: true
     permalink: /:collection/:path/
   talks:
@@ -267,10 +267,10 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _portfolio
+  # _opensource
   - scope:
       path: ""
-      type: portfolio
+      type: opensource
     values:
       layout: single
       author_profile: true
