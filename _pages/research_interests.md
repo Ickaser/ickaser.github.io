@@ -1,3 +1,11 @@
+---
+layout: archive
+title: "Research Interests"
+permalink: /research-interests/
+author_profile: true
+redirect_from:
+  - /research
+---
 
 # Research Background
 Lyophilization, better known as freeze drying, is an increasingly important step in development and manufacture of pharmaceutical products—the number of FDA-approved lyophilized drug products has increased significantly in the last decades (from [less than more than 10 new approvals each year before 1994 to more than 30 a year since 2016](https://pharmahub.org/resources/1118/download/LyoHUB_2024_Annual_Report_DIGITAL_22Mar2024a.pdf)). Fundamentally, many modern drugs like mRNA vaccines and other biologics have a short lifetime in the aqueous state, and lyophilization is a useful separation step when drugs are also thermally sensitive. That same thermal sensitivity sets the fundamental limits of how quickly lyophilization can proceed, since drying rate is closely coupled to product temperature.   Since the bulk of lyophilization costs is in amortized capital cost, an economical lyophilization process runs as quickly as possible within thermal limits, and this requires an effective mathematical model of the process to balance tradeoffs.
