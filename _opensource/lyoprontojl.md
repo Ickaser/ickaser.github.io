@@ -1,10 +1,9 @@
 ---
 title: "LyoPronto.jl"
-excerpt: "Usability improvements for DAE time integration in OrdinaryDiffEq.jl"
-date: 2025-10
+excerpt: "Julia package for lyophilization simulation & parameter fitting"
+date: 2025-10-31
 collection: opensource
 category: authored
 ---
 
-In OrdinaryDiffEq.jl, [PR \#2554](https://github.com/SciML/OrdinaryDiffEq.jl/pull/2554) added error messages when necessary packages weren't loaded and 
-[PR \#2698](https://github.com/SciML/OrdinaryDiffEq.jl/pull/2698) made type-stability possible for DAE solvers.
+[LyoPronto.jl](https://lyohub.github.io/LyoPronto.jl/dev/) began life as a Julia version of [LyoPRONTO](https://github.com/LyoHUB/LyoPRONTO), which I also maintain, but to solve the problems I was dealing with grew to have a much more robust setup for parameter fitting than is provided by LyoPRONTO.

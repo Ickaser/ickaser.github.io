@@ -1,7 +1,7 @@
 ---
 title: "DAE integration usability"
 excerpt: "Usability improvements for DAE time integration in OrdinaryDiffEq.jl"
-date: 2024-12
+date: 2024-12-20
 collection: opensource
 category: contribution
 ---

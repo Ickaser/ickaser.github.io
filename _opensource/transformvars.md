@@ -1,7 +1,7 @@
 ---
 title: "Composable (dimensional) transform"
 excerpt: "Enable mapping from real numbers to dimensional quantities in TransformVariables.jl"
-date: 2025-04
+date: 2025-04-30
 collection: opensource
 category: contribution
 ---
