@@ -10,6 +10,8 @@
 main:
   # - title: "Publications"
   #   url: /publications/
+  - title: "Research Interests"
+    url: /research-interests/
 
   # - title: "Talks"
   #   url: /talks/    
@@ -17,14 +19,14 @@ main:
   - title: "Teaching"
     url: /teaching/    
     
-  # - title: "Open Source Contributions"
-  #   url: /opensource/
+  - title: "Open Source Contributions"
+    url: /opensource/
         
   # - title: "Blog Posts"
   #   url: /year-archive/
     
-  # - title: "CV"
-  #   url: /cv/
+  - title: "CV"
+    url: /cv/
     
   # - title: "CV"
   #   url: /cv-json/

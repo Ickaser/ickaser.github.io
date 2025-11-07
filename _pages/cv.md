@@ -9,26 +9,5 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-
-Work experience
-======
-  
-Skills
-======
-
-Publications
-======
-  
-Talks
-======
-  
-Teaching
-======
-  
-Service and leadership
-======
-
-
-YAML???? Typst???
+<embed src="https://ickaser.github.io/files/CV_ISW.pdf" width="800" height="1200" 
+ type="application/pdf">
