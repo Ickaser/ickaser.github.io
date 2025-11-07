@@ -2,7 +2,9 @@
 title: "Unit-aware plotting"
 # excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
 excerpt: "Series of contributions to improve unit-aware plotting with Plots.jl, Unitful.jl, and Latexify.jl"
+date: 2025-09
 collection: opensource
+category: contribution
 ---
 
 
