@@ -1,6 +1,7 @@
 ---
 title: "RadLib: A Radiative Property Model Library for CFD"
 collection: publications
+category: manuscript
 permalink: /publication/2022-03-01-RadLib-A-Radiative-Property-Model-Library-for-CFD
 date: 2022-03-01 00:00:00
 venue: 'Computer Physics Communications'

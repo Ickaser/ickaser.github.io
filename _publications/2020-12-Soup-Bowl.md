@@ -1,6 +1,7 @@
 ---
 title: "Ambient Cooling of a Bowl of Soup"
 collection: publications
+category: manuscript
 permalink: /publication/2020-12-Soup-Bowl
 date: 2020-12-15 
 venue: 'Journal of Applied Engineering Mathematics'

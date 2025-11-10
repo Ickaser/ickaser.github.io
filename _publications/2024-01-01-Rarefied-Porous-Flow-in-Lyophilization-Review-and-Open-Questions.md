@@ -1,6 +1,7 @@
 ---
 title: "Rarefied Porous Flow in Lyophilization: Review and Open Questions"
 collection: publications
+category: conferences
 permalink: /publication/2024-01-01-Rarefied-Porous-Flow-in-Lyophilization-Review-and-Open-Questions
 date: 2024-01-01 00:00:00
 venue: 'AIP Conference Proceedings'
