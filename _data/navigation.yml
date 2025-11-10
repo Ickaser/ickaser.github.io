@@ -8,8 +8,7 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
-  # - title: "Publications"
-  #   url: /publications/
+
   - title: "Research Interests"
     url: /research-interests/
 
@@ -18,6 +17,9 @@ main:
 
   - title: "Teaching"
     url: /teaching/    
+
+  - title: "Publications"
+    url: /publications/
     
   - title: "Open Source Contributions"
     url: /opensource/
@@ -28,5 +30,3 @@ main:
   - title: "CV"
     url: /cv/
     
-  # - title: "CV"
-  #   url: /cv-json/
