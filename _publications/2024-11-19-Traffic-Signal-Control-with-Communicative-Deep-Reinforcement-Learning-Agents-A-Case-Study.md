@@ -1,7 +1,7 @@
 ---
 title: "Traffic Signal Control with Communicative Deep Reinforcement Learning Agents: A Case Study"
 collection: publications
-category: manuscript
+category: manuscripts
 permalink: /publication/2024-11-19-Traffic-Signal-Control-with-Communicative-Deep-Reinforcement-Learning-Agents-A-Case-Study
 date: 2024-11-19 00:00:00
 venue: 'arXiv preprint'

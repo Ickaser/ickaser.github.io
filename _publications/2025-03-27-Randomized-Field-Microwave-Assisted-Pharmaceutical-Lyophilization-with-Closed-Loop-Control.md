@@ -1,7 +1,7 @@
 ---
 title: "Randomized-Field Microwave-Assisted Pharmaceutical Lyophilization with Closed-Loop Control"
 collection: publications
-category: manuscript
+category: manuscripts
 permalink: /publication/2025-03-27-Randomized-Field-Microwave-Assisted-Pharmaceutical-Lyophilization-with-Closed-Loop-Control
 date: 2025-03-27 00:00:00
 venue: 'Scientific Reports'
