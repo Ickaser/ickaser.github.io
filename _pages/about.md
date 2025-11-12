@@ -12,9 +12,12 @@ I am a:
 - Julia enthusiast
 - PhD candidate
 - father
+- fluent Italian speaker without any Italian heritage
 - distance runner (half marathon best of 1:16, most recently a 1:29)
-- period Nintendo gamer (Legend of Zelda, Pokemon, indies)
-- board gamer
-- anime fan (Demon Slayer, Frieren, Spy x Family, Horimiya, etc.)
-- reader (Brandon Sanderson, fantasy, sci-fi)
-- poet (occasionally)
+
+I also like:
+- Nintendo games (Legend of Zelda, Pokemon, indies)
+- board games
+- anime (Demon Slayer, Frieren, Spy x Family, Horimiya, etc.)
+- novels (Brandon Sanderson, fantasy, sci-fi)
+- poetry (Dante Alighieri, Robert Frost, writing my own)
