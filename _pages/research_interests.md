@@ -7,14 +7,6 @@ redirect_from:
   - /research
 ---
 
-<style type="text/css">
-  .image-left {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    float: right;
-  }
-</style>
 
 # Research Background
 Lyophilization, better known as freeze drying, is an increasingly common step in development and manufacture of pharmaceuticals—in the last two decades, annual FDA approvals of new lyophilized drug products have [increased threefold](https://pharmahub.org/resources/1118/download/LyoHUB_2024_Annual_Report_DIGITAL_22Mar2024a.pdf). 
@@ -26,7 +18,7 @@ My experience, both at Purdue and during my Fulbright grant at the Politecnico d
 
 # Proposed Future Directions
 ## Emphasis 1: open source models with novice-friendly interfaces
-![](../images/gui_window.png){: .image-left}
+![](../images/gui_window.png){: float=right, width=30%}
 Experience (including mine) shows that code is essentially useless without good documentation and tutorials. Similarly, new science is most useful to industry when it does not take an expert to digest. My experience maintaining an industrially-relevant Python [library for lyophilization process design](https://lyopronto.geddes.rcac.purdue.edu) confirms that this does not happen automatically. Models need to have a simple, accessible interface (like a web GUI or mobile app) to see adoption outside expert communities, and these interfaces need ongoing maintenance. By creating and maintaining these interfaces, my research group will make models (both the equations and the code) accessible to industry, as well as to colleagues in other academic units. In contrast to previous efforts in the field of lyophilization, we will draw on software engineering best practices (like unit testing and continuous integration) to ensure models and their interfaces are reliable and maintainable. A first case will be developing an interactive application for microwave-assisted lyophilization, then using it to develop and showcase a new design space analogous to what is used for conventional lyophilization. Test suites ensure model implementations remain reliable and maintainable, justifying their use in the regulatory approval processes which shape the pharmaceutical industry.
 ## Emphasis 2: end-to-end model for mass transfer in lyophilization
 The mass transfer resistance of the partially-dried product is key to understanding the drying rate and therefore duration of lyophilization. The state of the art model for conventional lyophilization empirically describes this resistance with three empirical parameters that are known to depend on virtually every aspect of the process, from formulation composition to freezing and even the drying conditions themselves. This limits the usefulness of tabulated parameter values, and since each measurement of mass transfer resistance requires a full lyophilization cycle, process development can easily become very material-intensive and time-consuming.
