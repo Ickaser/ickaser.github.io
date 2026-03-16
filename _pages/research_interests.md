@@ -13,7 +13,7 @@ Many biologically-derived treatments have a naturally short lifetime in the aque
 
 My experience, both at Purdue and during my Fulbright grant at the Politecnico di Torino in Italy, is in developing and refining new physics-based models, building on the (40-year-old) state-of-the-art model for temperature in a vial during lyophilization. Though my passion lies especially in theory and computational research, models are most useful when they predict reality, so I have gathered, interpreted, and analyzed experimental data to assess model validity. This is true for both my work on experimentally-backed models for microwave heating and rarefied flow in lyophilized porous structures. With that background, I am equipped to bring together experiment, theory, and simulation for the “AI-enabled pharmaceutical innovation” called for by a recent [accord on US pharmaceutical manufacturing.](https://younginstitute.research.purdue.edu/collaborative-accord/)
 
-![Schematic of typical process model for pharmaceutical lyophilization.](images/2DVial_conv.png){:style="float: right; margin-right: 7px}
+![Schematic of typical process model for pharmaceutical lyophilization.](images/2DVial_conv.png){:style="float: right; margin-right: 7px"}
 
 # Proposed Future Directions
 ## Emphasis 1: make models easy to use for non-experts
