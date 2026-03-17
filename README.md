@@ -26,13 +26,14 @@ When you are initially working on your website, it is very useful to be able to 
     
     On most Linux distribution and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
     ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
+    sudo apt install ruby-dev ruby-bundler nodejs build-essential
     ```
     If you see error `Unable to locate package ruby-bundler`, `Unable to locate package nodejs `, run the following:
     ```bash
     sudo apt update && sudo apt upgrade -y
     ```
-    then try run `sudo apt install ruby-dev ruby-bundler nodejs` again.
+    then try run `sudo apt install ruby-dev ruby-bundler nodejs build-essential` again.
+    If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
 
     On MacOS the commands are:
     ```bash
@@ -52,7 +53,6 @@ When you are initially working on your website, it is very useful to be able to 
 1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
     You may also try `bundle exec jekyll serve -l -H localhost` to ensure jekyll to use specific dependencies on your own local machine.
 
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
 
 ## Using Docker
 
