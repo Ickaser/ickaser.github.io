@@ -82,6 +82,8 @@ publication_category:
     title: 'Books'
   manuscripts:
     title: 'Journal Articles'    
+  collaboration:
+    title: 'Big-Collaboration Journal Articles'    
   conferences:
     title: 'Conference Papers'
 opensource_category:
