@@ -1,7 +1,7 @@
 ---
 title: "A consensus framework for digital twin development in lyophilization"
 collection: publications
-category: collaboration
+category: manuscripts
 permalink: /publication/2026-08-16-Digital-Twin
 date: 2026-08-16 00:00:00
 venue: 'AAPS Open'
